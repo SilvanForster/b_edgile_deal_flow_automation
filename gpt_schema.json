@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Referenznummer": {
+      "type": "string"
+    },
+    "Projekt-ID": {
+      "type": "string"
+    },
+    "Unternehmen": {
+      "type": "string"
+    },
+    "Branche": {
+      "type": "string"
+    },
+    "Position": {
+      "type": "string"
+    },
+    "Vertragsart": {
+      "type": "string"
+    },
+    "Standort": {
+      "type": "string"
+    },
+    "Start": {
+      "type": "string"
+    },
+    "Ende": {
+      "type": "string"
+    },
+    "Dauer": {
+      "type": "number"
+    },
+    "Auslastung": {
+      "type": "integer"
+    },
+    "Approximierter Betrag": {
+      "type": "number"
+    },
+    "Projektbeschreibung": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Aufgaben": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Qualifikationen": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Anforderungen": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Zertifizierungen": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Sprachkenntnisse": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Hinweise zur Bewerbung": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "Kontaktdaten": {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string"
+        },
+        "E-Mail": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "required": [
+    "Referenznummer",
+    "Projekt-ID",
+    "Unternehmen",
+    "Branche",
+    "Position",
+    "Vertragsart",
+    "Standort",
+    "Start",
+    "Ende",
+    "Dauer",
+    "Auslastung",
+    "Approximierter Betrag",
+    "Projektbeschreibung",
+    "Aufgaben",
+    "Qualifikationen",
+    "Anforderungen",
+    "Zertifizierungen",
+    "Sprachkenntnisse",
+    "Hinweise zur Bewerbung",
+    "Kontaktdaten"
+  ]
+}
